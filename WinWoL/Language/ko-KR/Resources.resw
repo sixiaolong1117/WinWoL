@@ -172,6 +172,15 @@
   <data name="DialogSSHShutdownHeader.Text" xml:space="preserve">
     <value>SSH 종료</value>
   </data>
+  <data name="WoLShutdownPrompt.Text" xml:space="preserve">
+    <value>이 장치를 종료하시겠습니까?</value>
+  </data>
+  <data name="WoLShutdownConfirm.Content" xml:space="preserve">
+    <value>종료</value>
+  </data>
+  <data name="WoLShutdownCancel.Content" xml:space="preserve">
+    <value>취소</value>
+  </data>
   <data name="DialogSSHUserTextBox.Header" xml:space="preserve">
     <value>SSH 사용자</value>
   </data>

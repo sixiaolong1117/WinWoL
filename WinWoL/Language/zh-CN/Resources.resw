@@ -237,6 +237,15 @@
   <data name="DialogSSHShutdownHeader.Text" xml:space="preserve">
     <value>SSH 关机</value>
   </data>
+  <data name="WoLShutdownPrompt.Text" xml:space="preserve">
+    <value>确定要关机吗？</value>
+  </data>
+  <data name="WoLShutdownConfirm.Content" xml:space="preserve">
+    <value>确认</value>
+  </data>
+  <data name="WoLShutdownCancel.Content" xml:space="preserve">
+    <value>取消</value>
+  </data>
   <data name="DialogSSHUserTextBox.Header" xml:space="preserve">
     <value>SSH 用户</value>
   </data>

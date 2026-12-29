@@ -172,6 +172,15 @@
   <data name="DialogSSHShutdownHeader.Text" xml:space="preserve">
     <value>SSH Shutdown</value>
   </data>
+  <data name="WoLShutdownPrompt.Text" xml:space="preserve">
+    <value>Shut down this device?</value>
+  </data>
+  <data name="WoLShutdownConfirm.Content" xml:space="preserve">
+    <value>Shut down</value>
+  </data>
+  <data name="WoLShutdownCancel.Content" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
   <data name="DialogSSHUserTextBox.Header" xml:space="preserve">
     <value>SSH User</value>
   </data>
