@@ -58,13 +58,13 @@
         </Flyout>
         <Flyout x:Name="confirmationShutdownFlyout" Placement="Right">
             <StackPanel>
-                <TextBlock Margin="0,0,0,8" Text="确定要关机吗？" />
+                <TextBlock x:Uid="WoLShutdownPrompt" Margin="0,0,0,8" />
                 <StackPanel Orientation="Horizontal">
                     <Button
+                        x:Uid="WoLShutdownConfirm"
                         Margin="0,0,8,0"
-                        Click="ConfirmShutdown_Click"
-                        Content="确认" />
-                    <Button Click="CancelShutdown_Click" Content="取消" />
+                        Click="ConfirmShutdown_Click" />
+                    <Button x:Uid="WoLShutdownCancel" Click="CancelShutdown_Click" />
                 </StackPanel>
             </StackPanel>
         </Flyout>
